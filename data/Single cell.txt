@@ -1,0 +1,12 @@
+NCBI: GSE161529
+GSM4909253
+GSM4909277
+
+Tasks:
+Quality Control
+PCA
+UMAP
+DEG
+
+
+Requirements: Package Seurat in R or Scanpy in python
